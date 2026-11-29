@@ -1,5 +1,3 @@
-
-== 2. DESCRIPTIVE ANALYTICS ==
 == 1. DATA CLEANING==
 Raw rows/cols:(119390, 32)
 Raw cancellation rate: 0.370
@@ -13,195 +11,6 @@ After removing undefined segment / channel  86147        5
 Cleaned cancellation rate: 0.277
 ADR==0 rows kept for Problem 1, excluded from Problem 2:1029
 Clean analysis file:86147rows,20columns
-== 1. DATA CLEANING==
-Raw rows/cols:(119390, 32)
-Raw cancellation rate: 0.370
-                                      Step   Rows  Removed
-                                  Raw rows 119390        0
-        After removing zero-guest bookings  87230    32160
-           After removing zero-night stays  86639      591
-           After removing exact duplicates  86637        2
-             After removing undefined meal  86152      485
-After removing undefined segment / channel  86147        5
-Cleaned cancellation rate: 0.277
-ADR==0 rows kept for Problem 1, excluded from Problem 2:1029
-Clean analysis file:86147rows,20columns
-
-== 2. DESCRIPTIVE ANALYTICS ==
-
-== 2. DESCRIPTIVE ANALYTICS ==
-
-== 2. DESCRIPTIVE ANALYTICS ==
-
-== 2. DESCRIPTIVE ANALYTICS ==
-                             mean    std  min   25%   50%     75%    max
-lead_time                   80.24  86.10  0.0  12.0  50.0  125.00  709.0
-stays_in_weekend_nights      1.01   1.03  0.0   0.0   1.0    2.00   19.0
-stays_in_week_nights         2.63   2.03  0.0   1.0   2.0    4.00   50.0
-adults                       1.88   0.62  0.0   2.0   2.0    2.00   55.0
-children                     0.14   0.46  0.0   0.0   0.0    0.00   10.0
-babies                       0.01   0.11  0.0   0.0   0.0    0.00   10.0
-previous_cancellations       0.03   0.37  0.0   0.0   0.0    0.00   26.0
-total_of_special_requests    0.70   0.83  0.0   0.0   1.0    1.00    5.0
-adr                        107.19  51.18  0.0  73.0  99.0  134.35  510.0
-
-== 2. DESCRIPTIVE ANALYTICS ==
-                             mean    std  min   25%   50%     75%    max
-lead_time                   80.24  86.10  0.0  12.0  50.0  125.00  709.0
-stays_in_weekend_nights      1.01   1.03  0.0   0.0   1.0    2.00   19.0
-stays_in_week_nights         2.63   2.03  0.0   1.0   2.0    4.00   50.0
-adults                       1.88   0.62  0.0   2.0   2.0    2.00   55.0
-children                     0.14   0.46  0.0   0.0   0.0    0.00   10.0
-babies                       0.01   0.11  0.0   0.0   0.0    0.00   10.0
-previous_cancellations       0.03   0.37  0.0   0.0   0.0    0.00   26.0
-total_of_special_requests    0.70   0.83  0.0   0.0   1.0    1.00    5.0
-adr                        107.19  51.18  0.0  73.0  99.0  134.35  510.0
-
-== 2. DESCRIPTIVE ANALYTICS ==
-                             mean    std  min   25%   50%     75%    max
-lead_time                   80.24  86.10  0.0  12.0  50.0  125.00  709.0
-stays_in_weekend_nights      1.01   1.03  0.0   0.0   1.0    2.00   19.0
-stays_in_week_nights         2.63   2.03  0.0   1.0   2.0    4.00   50.0
-adults                       1.88   0.62  0.0   2.0   2.0    2.00   55.0
-children                     0.14   0.46  0.0   0.0   0.0    0.00   10.0
-babies                       0.01   0.11  0.0   0.0   0.0    0.00   10.0
-previous_cancellations       0.03   0.37  0.0   0.0   0.0    0.00   26.0
-total_of_special_requests    0.70   0.83  0.0   0.0   1.0    1.00    5.0
-adr                        107.19  51.18  0.0  73.0  99.0  134.35  510.0
-
-== 2. DESCRIPTIVE ANALYTICS ==
-                             mean    std  min   25%   50%     75%    max
-lead_time                   80.24  86.10  0.0  12.0  50.0  125.00  709.0
-stays_in_weekend_nights      1.01   1.03  0.0   0.0   1.0    2.00   19.0
-stays_in_week_nights         2.63   2.03  0.0   1.0   2.0    4.00   50.0
-adults                       1.88   0.62  0.0   2.0   2.0    2.00   55.0
-children                     0.14   0.46  0.0   0.0   0.0    0.00   10.0
-babies                       0.01   0.11  0.0   0.0   0.0    0.00   10.0
-previous_cancellations       0.03   0.37  0.0   0.0   0.0    0.00   26.0
-total_of_special_requests    0.70   0.83  0.0   0.0   1.0    1.00    5.0
-adr                        107.19  51.18  0.0  73.0  99.0  134.35  510.0
-
-Cancellation rate byhotel
-              Bookings  Cancel_rate
-hotel                              
-City Hotel       53038        0.302
-Resort Hotel     33109        0.238
-
-Cancellation rate bymarket_segment
-                Bookings  Cancel_rate
-market_segment                       
-Aviation             222        0.198
-Complementary        676        0.120
-Corporate           4150        0.122
-Direct             11578        0.148
-Groups              4669        0.277
-Offline TA/TO      13584        0.150
-Online TA          51268        0.355
-
-Cancellation rate bydeposit_type
-              Bookings  Cancel_rate
-deposit_type                       
-No Deposit       85010        0.269
-Non Refund        1030        0.947
-Refundable         107        0.243
-
-Cancellation rate bycustomer_type
-                 Bookings  Cancel_rate
-customer_type                         
-Contract             3105        0.165
-Group                 534        0.099
-Transient           71148        0.304
-Transient-Party     11360        0.153
-
-Cancellation rate bydistribution_channel
-                      Bookings  Cancel_rate
-distribution_channel                       
-Corporate                 4986        0.128
-Direct                   12654        0.149
-GDS                        178        0.202
-TA/TO                    68329        0.312
-
-Cancellation rate bymeal
-      Bookings  Cancel_rate
-meal                       
-BB       67413        0.267
-FB         359        0.276
-HB        9029        0.271
-SC        9346        0.357
-
-Cancellation rate byarrival_date_year
-                   Bookings  Cancel_rate
-arrival_date_year                       
-2015                  13088        0.206
-2016                  41749        0.267
-2017                  31310        0.321
-
-== 2. DESCRIPTIVE ANALYTICS ==
-                             mean    std  min   25%   50%     75%    max
-lead_time                   80.24  86.10  0.0  12.0  50.0  125.00  709.0
-stays_in_weekend_nights      1.01   1.03  0.0   0.0   1.0    2.00   19.0
-stays_in_week_nights         2.63   2.03  0.0   1.0   2.0    4.00   50.0
-adults                       1.88   0.62  0.0   2.0   2.0    2.00   55.0
-children                     0.14   0.46  0.0   0.0   0.0    0.00   10.0
-babies                       0.01   0.11  0.0   0.0   0.0    0.00   10.0
-previous_cancellations       0.03   0.37  0.0   0.0   0.0    0.00   26.0
-total_of_special_requests    0.70   0.83  0.0   0.0   1.0    1.00    5.0
-adr                        107.19  51.18  0.0  73.0  99.0  134.35  510.0
-
-Cancellation rate byhotel
-              Bookings  Cancel_rate
-hotel                              
-City Hotel       53038        0.302
-Resort Hotel     33109        0.238
-
-Cancellation rate bymarket_segment
-                Bookings  Cancel_rate
-market_segment                       
-Aviation             222        0.198
-Complementary        676        0.120
-Corporate           4150        0.122
-Direct             11578        0.148
-Groups              4669        0.277
-Offline TA/TO      13584        0.150
-Online TA          51268        0.355
-
-Cancellation rate bydeposit_type
-              Bookings  Cancel_rate
-deposit_type                       
-No Deposit       85010        0.269
-Non Refund        1030        0.947
-Refundable         107        0.243
-
-Cancellation rate bycustomer_type
-                 Bookings  Cancel_rate
-customer_type                         
-Contract             3105        0.165
-Group                 534        0.099
-Transient           71148        0.304
-Transient-Party     11360        0.153
-
-Cancellation rate bydistribution_channel
-                      Bookings  Cancel_rate
-distribution_channel                       
-Corporate                 4986        0.128
-Direct                   12654        0.149
-GDS                        178        0.202
-TA/TO                    68329        0.312
-
-Cancellation rate bymeal
-      Bookings  Cancel_rate
-meal                       
-BB       67413        0.267
-FB         359        0.276
-HB        9029        0.271
-SC        9346        0.357
-
-Cancellation rate byarrival_date_year
-                   Bookings  Cancel_rate
-arrival_date_year                       
-2015                  13088        0.206
-2016                  41749        0.267
-2017                  31310        0.321
 
 == 2. DESCRIPTIVE ANALYTICS ==
                              mean    std  min   25%   50%     75%    max
@@ -285,76 +94,126 @@ Oct         107.0          60.0
 Nov          86.0          47.0
 Dec          88.0          54.0
 
-== 3. DIAGNOSTIC ANALYTICS ==
-            Variable  Chi-square  df       p-value  Cramers_V
-      market_segment      4215.3   6  0.000000e+00      0.221
-        deposit_type      2329.1   2  0.000000e+00      0.164
-distribution_channel      2014.0   3  0.000000e+00      0.153
-       customer_type      1401.5   3 1.375277e-303      0.128
-   is_repeated_guest       617.5   1 2.679109e-136      0.085
-  arrival_date_month       618.9  11 1.293700e-125      0.085
-               hotel       415.3   1  2.614226e-92      0.069
-                meal       328.8   3  5.826141e-71      0.062
-  reserved_room_type       275.4   8  6.858550e-55      0.057
-                 Variable  Median_cancelled  Median_kept  MannWhitney_p
-                lead_time              80.0         38.0   0.000000e+00
-             total_nights               3.0          3.0  1.730119e-192
-                   adults               2.0          2.0  6.058577e-150
-   previous_cancellations               0.0          0.0  3.729854e-300
-total_of_special_requests               0.0          1.0   0.000000e+00
-                      adr             109.8         95.0   0.000000e+00
-                               Odds_ratio  CI_low  CI_high  p_value
-deposit_type_Non Refund            49.847  37.503   66.255    0.000
-previous_cancellations              2.561   2.348    2.793    0.000
-market_segment_Online TA            1.905   1.352    2.684    0.000
-customer_type_Transient             1.844   1.658    2.051    0.000
-deposit_type_Refundable             1.488   0.926    2.391    0.100
-children                            1.204   1.164    1.244    0.000
-adults                              1.156   1.117    1.195    0.000
-babies                              1.097   0.936    1.285    0.254
-total_nights                        1.058   1.051    1.064    0.000
-lead_time                           1.005   1.005    1.005    0.000
-customer_type_Transient-Party       0.837   0.740    0.947    0.005
-hotel_Resort Hotel                  0.816   0.787    0.846    0.000
-customer_type_Group                 0.802   0.569    1.131    0.209
-market_segment_Complementary        0.732   0.481    1.112    0.144
-market_segment_Corporate            0.625   0.438    0.892    0.010
-market_segment_Groups               0.622   0.435    0.889    0.009
-market_segment_Direct               0.574   0.406    0.811    0.002
-total_of_special_requests           0.509   0.498    0.522    0.000
-market_segment_Offline TA/TO        0.369   0.261    0.522    0.000
-is_repeated_guest                   0.284   0.238    0.340    0.000
-Logit pseudo R2: 0.151
+== 2b. DESCRIPTIVE ANALYTICS - ADR (average daily rate) ==
+Bookings with ADR = 0 (excluded here, often complimentary stays):1029
+Bookings used for ADR analysis:85118
+               ADR
+count     85118.00
+mean        108.48
+std          50.10
+min           0.26
+5%           41.47
+25%          74.75
+50%          99.00
+75%         135.00
+95%         205.00
+max         510.00
+skewness      1.04
 
-===4a. PREDICTIVE CANCELLATION (time-based split: train 2015-16, test 2017)==
-Train rows 54837, test rows 31310, test cancel rate 0.321
+ADR by hotel
+              Bookings   Mean  Median   Std   P25    P75
+hotel                                                   
+City Hotel       52316  113.2   106.2  39.5  85.0  135.0
+Resort Hotel     32802  101.0    80.0  62.7  53.0  135.0
 
-Cancellation models (with_deposit), threshold 0.5:
-                  Model  Accuracy  Precision  Recall    F1  ROC_AUC  PR_AUC
-Majority-class baseline     0.679        NaN   0.000   NaN    0.500   0.321
-    Logistic regression     0.729      0.676   0.302 0.417    0.746   0.598
-Decision tree (depth 6)     0.736      0.637   0.415 0.503    0.755   0.557
-          Random forest     0.735      0.639   0.402 0.493    0.763   0.595
+ADR by market_segment
+                Bookings   Mean  Median   Std
+market_segment                               
+Online TA          51228  119.0   111.2  48.8
+Direct             11498  118.3   108.0  57.9
+Aviation             222  102.4    95.0  14.7
+Offline TA/TO      13464   82.7    80.0  35.0
+Groups              4513   78.1    70.0  35.2
+Corporate           4131   69.3    65.0  31.8
+Complementary         62   34.5    20.0  35.9
 
-Cancellation models (without_deposit), threshold 0.5:
-                  Model  Accuracy  Precision  Recall    F1  ROC_AUC  PR_AUC
-Majority-class baseline     0.679        NaN   0.000   NaN    0.500   0.321
-    Logistic regression     0.724      0.652   0.301 0.412    0.739   0.569
-Decision tree (depth 6)     0.728      0.623   0.389 0.479    0.743   0.533
-          Random forest     0.732      0.636   0.389 0.483    0.759   0.575
+ADR by customer_type
+                 Bookings   Mean  Median   Std
+customer_type                                 
+Transient           70395  112.1   103.8  51.2
+Contract             3101   93.3    91.0  34.2
+Transient-Party     11114   90.7    84.0  41.5
+Group                 508   89.6    77.8  47.9
 
-Confusion matrix (RF, 0.5):
-[[18959  2289]
- [ 6018  4044]]
+ADR by reserved_room_type
+                    Bookings   Mean  Median   Std
+reserved_room_type                               
+H                        590  190.7   185.0  73.8
+G                       1959  184.1   180.0  71.8
+F                       2740  172.3   177.3  57.8
+C                        872  163.5   164.8  68.1
+L                          6  124.7   143.0  69.5
+D                      17151  123.4   123.3  46.8
+E                       5907  128.2   117.0  58.4
+A                      54930   94.3    90.0  38.7
+B                        963   93.6    88.8  32.1
 
-== 4b. PREDICTIVE - ADR (positive ADR only; same time split) ==
-                  Model     R2  Adjusted_R2   RMSE    MAE
-  Baseline (train mean) -0.120          NaN 57.258 42.139
-      Linear regression  0.382        0.381 42.536 30.418
-Random forest regressor  0.669        0.669 31.103 22.646
-OLS (full clean sample) adj R2 0.443; Durbin-Watson 0.73
+ADR by deposit_type
+              Bookings   Mean  Median   Std
+deposit_type                               
+No Deposit       83981  108.8    99.4  50.2
+Non Refund        1030   87.3    85.0  33.5
+Refundable         107   79.9    70.0  36.7
 
-== 5. PRESCRIPTIVE - overbooking / deposit scenarios (ASSUMPTIONS, not data) ==
-Policy: if predicted cancel probability >= threshold, the hotel accepts one extra booking per flagged booking.
-True positive (flagged and cancels): resold room earns resale_rate x booking value (ADR x nights).
-False positive (flagged but guest arrives): hotel must walk a guest, costing walk_mult x that booking's ADR (one night).
+ADR by meal
+      Bookings   Mean  Median   Std
+meal                               
+FB         344  150.0   139.0  76.7
+HB        8935  135.5   121.0  64.2
+BB       66579  105.8    98.0  49.0
+SC        9260  100.5    97.0  26.4
+
+ADR by distribution_channel
+                      Bookings   Mean  Median   Std
+distribution_channel                               
+GDS                        177  123.0   120.0  39.2
+Direct                   12076  115.6   103.9  58.3
+TA/TO                    67976  109.9   101.0  48.5
+Corporate                 4889   70.9    65.0  32.0
+
+ADR by is_repeated_guest
+                   Bookings   Mean  Median   Std
+is_repeated_guest                               
+0                     82208  109.7   100.0  50.0
+1                      2910   75.4    65.0  42.1
+
+ADR by arrival_date_year
+                   Bookings   Mean  Median   Std
+arrival_date_year                               
+2017                  31041  120.4   112.0  54.1
+2016                  41321  103.4    95.0  46.6
+2015                  12756   95.8    88.0  44.8
+
+Median ADR by lead_band
+           Bookings  Median   Mean
+lead_band                         
+0-7           17228    88.0   96.7
+8-30          15957   102.4  112.6
+31-90         22370   103.0  112.3
+91-180        18001   108.0  114.7
+181-365       11015    96.3  104.4
+366+            547    80.0   83.1
+
+Median ADR by nights_band
+             Bookings  Median   Mean
+nights_band                         
+1               16675    90.0   98.9
+2-3             32931   103.5  110.3
+4-7             30771   100.9  111.7
+8-14             4388    98.4  110.6
+15+               353    74.8   84.3
+
+Median ADR by party
+       Bookings  Median   Mean
+party                         
+1         15209    78.0   83.0
+2         56040    96.3  103.2
+3          9915   142.0  145.2
+4          3821   186.5  188.1
+5+          133   226.0  218.0
+
+Mean ADR, hotel by month
+               Jan   Feb   Mar    Apr    May    Jun    Jul    Aug    Sep    Oct   Nov   Dec
+hotel                                                                                      
+City Hotel    87.0  91.0  95.0  119.0  130.0  126.0  122.0  127.0  122.0  110.0  92.0  96.0
+Resort Hotel  50.0  55.0  59.0   80.0   82.0  113.0  158.0  189.0  102.0   66.0  50.0  67.0
